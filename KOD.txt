@@ -1,0 +1,23 @@
+SELECT store_id,product_id quantity
+FROM stok
+WHERE (quantity BETWEEN 20 and 25);
+
+SELECT    *
+FROM       Customers
+WHERE      (CustomerName LIKE 'a%')
+
+
+SELECT      first_name
+FROM        calısanlar
+UNION
+SELECT      product_name
+FROM        urunler
+   
+SELECT *
+FROM  stok INNER JOIN
+magazalar ON
+magazalar.store_id=stok.store_id
+
+SELECT store_id,product_id
+FROM stok
+WHERE (quantity BETWEEN 20 AND 25)
